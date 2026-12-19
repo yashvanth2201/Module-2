@@ -12,8 +12,16 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+~~~
+def result(a, b):
+    print(a % b)
+a = int(input())
+b = int(input())
+result(a, b)
+~~~
 
 ## Output
+<img width="542" height="90" alt="image" src="https://github.com/user-attachments/assets/6ab43726-9d9f-40d1-88f3-4a75d11bf7ac" />
 
 ## Result
+Thus the Given Program is successfully Done 
